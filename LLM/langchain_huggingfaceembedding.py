@@ -1,0 +1,42 @@
+import torch
+import os
+from dotenv import load_dotenv
+load_dotenv()
+
+from langchain_community.document_loaders import TextLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_huggingface import HuggingFaceEmbeddings
+
+# 1. Load document
+loader = TextLoader(
+    r"C:\Users\lsk\OneDrive - Infor\Desktop\jquery-versions\imp\python\LLM\test.txt",
+    encoding="utf-8"
+)
+
+text_doc = loader.load()
+
+# 2. Split document
+text_splitter = RecursiveCharacterTextSplitter(
+    chunk_size=100,
+    chunk_overlap=20,
+    length_function=len,
+    is_separator_regex=False
+)
+
+finaldoc = text_splitter.split_documents(text_doc)
+print("Number of chunks:", len(finaldoc))
+print("First chunk:", finaldoc[0].page_content)
+
+# 3. Create HuggingFace embeddings with token
+model_name = "all-MiniLM-L6-v2"
+hf_token = os.getenv("HF_TOKEN")
+embeddings = HuggingFaceEmbeddings(
+    model_name=model_name,
+    model_kwargs={"token": hf_token}
+)
+
+# 4. Test embedding
+text = 'this is text document'
+query_res = embeddings.embed_query(text)
+print("\nEmbedding dimension:", len(query_res))
+print("First 5 values:", query_res[:5])

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat - FastAPI Learning Project</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            padding: 1rem;
+            background: #16213e;
+            text-align: center;
+            border-bottom: 1px solid #0f3460;
+        }
+        header h1 { font-size: 1.2rem; color: #4fc3f7; }
+        #chat-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .message {
+            max-width: 75%;
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            line-height: 1.5;
+            white-space: pre-wrap;
+        }
+        .message.user {
+            align-self: flex-end;
+            background: #0f3460;
+            color: #e0e0e0;
+        }
+        .message.assistant {
+            align-self: flex-start;
+            background: #1a1a2e;
+            border: 1px solid #333;
+        }
+        .message.error {
+            align-self: center;
+            background: #4a1010;
+            color: #ff6b6b;
+            font-size: 0.85rem;
+        }
+        #input-area {
+            display: flex;
+            gap: 0.5rem;
+            padding: 1rem;
+            background: #16213e;
+            border-top: 1px solid #0f3460;
+        }
+        #msg-input {
+            flex: 1;
+            padding: 0.75rem;
+            border: 1px solid #0f3460;
+            border-radius: 8px;
+            background: #1a1a2e;
+            color: #eee;
+            font-size: 1rem;
+            outline: none;
+        }
+        #msg-input:focus { border-color: #4fc3f7; }
+        #send-btn {
+            padding: 0.75rem 1.5rem;
+            background: #4fc3f7;
+            color: #1a1a2e;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        #send-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+        .typing { opacity: 0.6; font-style: italic; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AI Chat — FastAPI + LLM</h1>
+    </header>
+    <div id="chat-container" role="log" aria-live="polite"></div>
+    <div id="input-area">
+        <label for="msg-input" class="sr-only">Message</label>
+        <input id="msg-input" type="text" placeholder="Type your message..."
+               aria-label="Type your message" autocomplete="off" />
+        <button id="send-btn">Send</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

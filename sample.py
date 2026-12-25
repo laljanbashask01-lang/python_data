@@ -1,0 +1,3 @@
+import basha
+basha.welcome()
+

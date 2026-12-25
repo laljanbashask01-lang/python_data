@@ -1,0 +1,9 @@
+employee_id,name,department_id,role,location,salary,experience_years
+1,Alice Johnson,1,Software Engineer,New York,90000,3
+2,Michael Chen,1,Senior Software Engineer,San Francisco,125000,6
+3,Sarah Williams,2,Product Manager,Chicago,115000,7
+4,David Brown,3,Data Scientist,Boston,135000,5
+5,Emma Davis,1,Tech Lead,Seattle,145000,9
+6,James Wilson,4,Marketing Analyst,Austin,85000,2
+7,Olivia Martinez,3,ML Engineer,Denver,130000,4
+8,Noah Anderson,5,Sales Executive,Miami,78000,3

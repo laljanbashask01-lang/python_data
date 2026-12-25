@@ -1,0 +1,13 @@
+
+awscli
+streamlit>=1.36.0
+boto3>=1.34.0
+botocore>=1.34.0
+langchain>=0.2.12
+langchain-community>=0.2.11
+langchain-aws>=0.1.16
+langchain-text-splitters>=0.2.2
+faiss-cpu>=1.8.0
+pypdf>=4.2.0
+python-dotenv>=1.0.1
+

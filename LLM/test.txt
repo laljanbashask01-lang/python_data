@@ -1,0 +1,36 @@
+This is a test text file for RAG application.
+It contains sample content to test document loading.
+
+Section 1: Introduction
+-----------------------
+This document is designed to test various RAG (Retrieval-Augmented Generation) 
+functionality including document parsing, embedding generation, and similarity 
+search in vector databases.
+
+Section 2: Document Structure
+-----------------------------
+The document contains multiple sections with headings and subheadings.
+Each section has multiple paragraphs to test text splitting algorithms.
+
+Section 3: Key Features
+-----------------------
+- Text extraction capabilities
+- Metadata preservation
+- Multi-format support
+- Chunking strategies
+- Embedding generation
+
+Section 4: Testing Scenarios
+----------------------------
+1. Single document processing
+2. Batch document ingestion
+3. Query relevance scoring
+4. Context window management
+5. Reranking algorithms
+
+Section 5: Conclusion
+---------------------
+This test file helps validate the complete RAG pipeline from document 
+ingestion to answer generation.
+
+End of document.

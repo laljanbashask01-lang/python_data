@@ -1,0 +1,52 @@
+# RAG Application Requirements
+
+# Data Loading
+pandas
+numpy
+PyPDF2
+python-docx
+unstructured
+langchain
+langchain-community
+beautifulsoup4
+requests
+arxiv
+
+# Text Splitting
+langchain-text-splitters
+nltk
+spacy
+
+# Embeddings
+sentence-transformers
+openai
+tiktoken
+
+# Vector Database
+chromadb
+faiss-cpu
+pinecone-client
+qdrant-client
+
+# LLM Integration
+langchain-openai
+langchain-community
+
+# Utilities
+python-dotenv
+tqdm
+
+
+#gemini api key 
+langchain-google-genai
+#deploy
+langserve
+fastapi
+uvicorn
+sse-starlette
+langchain-groq
+langchain-core
+langgraph
+langsmith
+langchain-tavily
+
